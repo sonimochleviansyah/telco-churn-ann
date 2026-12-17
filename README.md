@@ -28,7 +28,7 @@ Akurasi 79,1% | Churn: precision 0,62, recall 0,54, F1 0,58. Data tidak seimbang
 
 Push repo ke GitHub, lalu deploy di Streamlit Community Cloud (https://share.streamlit.io) dengan file utama `app.py`.
 
-# Authon
+# Author
 
 Nama : Soni Moch Leviansyah
 Nim : 301240030
