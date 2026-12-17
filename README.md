@@ -26,7 +26,7 @@ Akurasi 79,1% | Churn: precision 0,62, recall 0,54, F1 0,58. Data tidak seimbang
 
 ## Deployment
 
-Push repo ke GitHub, lalu deploy di Streamlit Community Cloud (https://share.streamlit.io) dengan file utama `app.py`.
+Push repo ke GitHub, lalu deploy di Streamlit Community Cloud (https://telco-churn-ann-8zpcuvyssiuycoae2sykqg.streamlit.app/) dengan file utama `app.py`.
 
 # Author
 
